@@ -1,0 +1,406 @@
+id,brand_id,category_id,compare_at_price,created_at,description,is_active,name,price,sku,slug
+1,11,1,176.29,10/12/2020 18:52,Ships in one business day,TRUE,Luxurious Rubber Car,15.94,SKU-QXV-9003,p-e584df69
+2,2,18,196.13,28/5/2020 2:11,Ships in one business day,TRUE,Luxurious Steel Towels,157.57,SKU-QGG-9297,p-d07064f0
+3,39,1,,17/8/2021 15:55,New this season,TRUE,Soft Granite Bike,134.1,SKU-WOJ-3454,p-b3becdff
+,39,16,108.19,20/4/2021 0:09,Customer favourite,TRUE,Fantastic Gold Hat,108.19,SKU-PLZ-6978,p-ade77443
+5,21,5,45.4,,Limited stock,TRUE,Practical Bronze Chicken,45.4,SKU-BOG-0511,p-0f838b44
+6,5,1,,1/10/2019 17:30,Eligible for free returns,FALSE,Bespoke Wooden Keyboard,29.47,SKU-BVC-0653,p-b7defd45
+7,16,8,116.48,9/7/2021 9:24,Limited stock,FALSE,Oriental Wooden Bacon,116.48, SKU-KFH-9845,p-1189b7da
+8,1,1,204.12,28/11/2023 18:50,New this season,TRUE,Rustic Marble Soap,64.92,SKU-PXV-9457,p-aa6abba6
+,13,2,159.32,28/2/2019 12:10,Eligible for free returns,TRUE,Soft Wooden Chicken,159.32,SKU-VPL-3404,p-106efc42
+10,31,2,,5/5/2019 16:47,Limited stock,TRUE,Unbranded Plastic Pizza,104.65,SKU-LWM-5535,p-ffa1b2e9
+11,6,13,,1/12/2024 21:46,Ships in one business day,TRUE,,104.48,SKU-GTU-4204,p-40a1bfde
+,2,4,,26/7/2023 12:09,Limited stock,TRUE,Gorgeous Steel Pizza,4.35,SKU-QMU-7528,p-2cf48e13
+13,3,1,,2/9/2023 13:19,Ships in one business day,TRUE,Fantastic Ceramic Mouse,76.38,SKU-ZBD-4124,p-0c597680
+14,23,2,,23/4/2019 0:47,,TRUE,Gorgeous Steel Bike,,SKU-UDQ-3935,p-c6f1d118
+15,1,2,183.85,24/4/2022 3:41,New this season,FALSE,Modern Bamboo Pizza,20.17,SKU-NXY-0643,p-ef426f7b
+,3,3,,23/2/2023 11:56,New this season,TRUE,Small Bamboo Chips,32.53,SKU-NNF-2573,
+17,1,6,46.74,13/2/2021 5:50,Customer favourite,TRUE,Oriental Steel Salad,46.74,SKU-WCM-3826,p-d1f60855
+18,9,1,,23/5/2019 22:29,Limited stock,TRUE,Generic Bronze Gloves,151.19,SKU-JQY-2010,P-ACB4FD68
+19,37,3,,4/3/2021 16:29,CUSTOMER FAVOURITE,TRUE,Generic Bamboo Sausages,26.79,SKU-AVT-3544,p-60003103
+20,17,7,,12/8/2022 18:39,Ships in one business day,TRUE,,23.55,SKU-HVG-0473,p-56e40372
+21,5,22,,15/3/2019 17:58,New this season,TRUE,Fresh Cotton Pizza,7.65,SKU-LEO-7512,p-44f1373b
+22,6,4,,4/3/2024 17:03,New this season,TRUE,Frozen Concrete Chair,85.79,SKU-AJK-2781,p-4cc8eb7c
+23,1,1,,20/7/2019 14:57,New this season,TRUE,Small Aluminum Shoes,38.49,SKU-FKK-4543,p-8b4a33cf
+24,24,5,,31/1/2019 17:12,Eligible for free returns,TRUE,Frozen Granite Sausages,15.36,SKU-BVM-0454,p-1f1a8d81
+25,1,20,62.4,12/12/2020 2:46,Limited stock,TRUE,Ergonomic Metal Pants,62.4,SKU-YMX-9204,p-261191a9
+26,25,6,180,20/8/2020 15:16,New this season,TRUE,Bespoke Gold Pants,4.33,SKU-SJN-5704,p-a3d39ac7
+27,27,1,,19/11/2021 16:50,New this season,FALSE,Gorgeous Aluminum Chicken,3.34,SKU-UYJ-9809,p-4eb9fb07
+,15,19,,8/9/2023 2:47,New this season,TRUE,Refined Ceramic Car,38.9,SKU-FVV-7211,p-32fdebb8
+29,10,2,67.8,2/7/2022 7:56,Limited stock,TRUE,Tasty Bamboo Chicken,51.16,SKU-MGH-6294,p-2c5d3bd2
+30,1,2,,22/5/2021 15:04,Limited stock,TRUE,Electronic Ceramic Chair,21.52,SKU-SGP-5979,p-80107dd3
+31,10,2,,2/8/2023 23:31,Customer favourite,TRUE,Handmade Wooden Shirt,103.02,SKU-KNI-6218,p-1edeaa31
+32,36,1,,29/5/2019 21:13,Customer favourite,TRUE,Awesome Gold Salad,3.8,SKU-YOI-2433,p-d0bf3c7c
+,21,2,,28/6/2019 17:59,Ships in one business day,TRUE,Fantastic Bamboo Mouse,4.39,SKU-VJA-3135,p-5861b48c
+34,1,20,106.94,16/1/2019 6:22,Limited stock,TRUE,Fantastic Ceramic Chair,37.4,SKU-MIH-8532,p-6c115e80
+35,25,1,135.84,16/8/2022 6:42,Limited stock,TRUE,Tasty Cotton Chair,135.84,SKU-RZT-6331,p-7a0c6218
+36,21,1,134.05,17/2/2022 13:58,Ships in one business day,TRUE,Refined Aluminum Tuna,8.74,SKU-KAS-0892,p-882ce553
+37,25,8,,4/5/2023 7:27,New this season,TRUE,Small Ceramic Cheese,12.44,,p-39d22ece
+38,1,12,,17/9/2019 22:17,New this season,TRUE,Incredible Cotton Fish,42.17,SKU-MBE-1020,p-62fc08eb
+39,35,5,29.41,1/10/2020 2:37,Ships in one business day,TRUE,Small Bamboo Soap,3.1,SKU-MGI-5949,p-c0de9516
+,12,2,14.51,25/4/2023 2:33,Customer favourite,TRUE,Modern Concrete Sausages,,SKU-XRE-9320,p-8d1861e4
+41,1,1,190.74,22/10/2019 0:54,Limited stock,TRUE, Bespoke Cotton Table,142.35,SKU-PFD-2923,p-23906c09
+42,1,2,160.32,,Customer favourite,TRUE,Handmade Metal Tuna,22.04,SKU-CLR-9948,p-3bbb50bf
+43,13,13,,25/12/2021 0:47,Eligible for free returns,TRUE,Handcrafted Marble Towels,18.16,SKU-CUK-5034,p-3e09ea9b
+44,3,22,,7/3/2024 13:52,New this season,TRUE,Awesome Concrete Hat,148.02,SKU-PAI-3255,p-137e726b
+45,18,7,43.36,1/11/2023 15:02,Limited stock,TRUE,Incredible Cotton Gloves,22.32,SKU-QEG-0505,p-c5937a32
+46,28,11,41.93,10/7/2022 7:40,Customer favourite,FALSE,Practical Plastic Soap,41.93,SKU-RGU-6070,p-81e171ff
+,15,4,96.44,23/10/2020 21:22,Ships in one business day,TRUE,Rustic Marble Mouse,3.22,SKU-XIM-5225,p-8c34a05b
+48,3,5,,5/5/2025 23:28,Eligible for free returns,TRUE,Handmade Ceramic Keyboard,126.7,SKU-SPK-6818,p-602772c3
+49,1,2,70.76,24/7/2019 19:05,Limited stock,TRUE,Modern Rubber Table,70.76,,p-c43acac3
+50,5,1,,29/3/2023 12:32,New this season,TRUE,Unbranded Steel Shoes,4.63,SKU-TVI-4785,p-da78d6e0
+51,38,21,,17/8/2024 6:03,New this season,TRUE,Soft Wooden Chips,35.95,SKU-YGS-1789,p-9a4b1df6
+52,4,1,,27/5/2021 5:33,Ships in one business day,TRUE,Unbranded Silk Car,15.93,KSU-CRR-3046,p-1f315185
+53,15,3,145.61,27/6/2020 1:01,Limited stock,TRUE,Bespoke Metal Salad,3.6,sku-jht-0721,p-17431f45
+54,1,5,155.04,13/2/2025 15:55,Customer favourite,TRUE,Small Bamboo Towels,155.04,SKU-EUI-8097,p-8b9a1872
+55,1,21,175.08,1/11/2019 23:42,Limited stock,TRUE,Rustic Cotton Chicken,60.08,SKU-GDH-3609,p-c9e0a9e5
+56,2,1,,4/10/2019 11:21,Customer favourite,TRUE,Oriental Rubber Table,77.5,SKU-ZRR-2928,p-82e727db
+57,32,2,,31/3/2024 17:44,Ships in one business day,TRUE,Incredible Plastic Towels,78.14,SKU-AKP-3992,p-2d9c32bf
+58,9,1,,29/5/2019 9:26,Limited stock,TRUE,Modern Concrete Hat,29.77,SKU-NTH-9002,p-cea4d115
+59,4,10,166.2,1/1/2024 10:56,Limited stock,TRUE,Practical Bamboo Soap,24.93,SKU-IMV-9492,p-bc56cafb
+60,18,2,55.97,11/7/2023 20:11,Ships in one business day,TRUE,Intelligent Ceramic Cheese,7,SKU-JBI-2490,p-51ab8e09
+61,5,4,,8/8/2023 13:28,Eligible for free returns,TRUE,Bespoke Steel Fish,131.18,sku-jou-0506,p-d0c72a11
+,27,14,,25/10/2022 21:36,Limited stock,TRUE,Elegant Cotton Cheese,20.27,SKU-REV-4998,p-9c7e318d
+63,6,1,,,Eligible for free returns,TRUE,Small Metal Shoes,115.96,SKU-RKV-4621,p-c41c989b
+64,3,1,94.5,10/2/2023 22:24,Ships in one business day,TRUE,Rustic Ceramic Chair,12.3,sku-jey-9884,
+65,12,1,,31/10/2019 11:57,New this season,TRUE,Unbranded Concrete Salad,60.22,SKU-AYZ-7707,p-69e1f3bb
+66,1,20,,25/11/2023 7:29,New this season,FALSE,Bespoke Wooden Hat,15.41,SKU-KWR-9967,p-da35536c
+67,3,17,217.59,15/4/2025 16:49,Ships in one business day,TRUE,Oriental Silk Bacon,147.45,SKU-MVV-9772,P-095F57E8
+68,23,7,,21/12/2022 13:51,Customer favourite,TRUE,Handcrafted Granite Pants,81.73,SKU-KHK-7951,p-f7dffda3
+69,1,3,169.11,18/9/2023 22:53,Eligible for free returns,TRUE,Generic Gold Table,52.99,SKU-SOT-4600,p-618ccd56 
+,15,2,48.64,8/2/2020 5:08,Customer favourite,TRUE,Unbranded Granite Shirt,47.02,SKU-RTB-0310,p-59e735d7
+71,22,5,198.58,23/9/2021 11:34,,FALSE,Modern Steel Soap,10.1,SKU-VWG-3596,p-ad5f7b20
+72,6,15,,3/2/2020 17:13,Eligible for free returns,TRUE,Refined Silk Mouse,36.06,SKU-UMS-5343,p-9c45999e
+73,5,2,,8/12/2019 0:48,Customer favourite,TRUE,Modern Wooden Keyboard,4.84,SUK-RIT-0669,p-ff6a8424
+74,32,1,,1/8/2022 22:00,Eligible for free returns,TRUE,Soft Concrete Keyboard,14.57,SKU-BQU-2998,p-e6823a96
+75,1,3,119.25,30/10/2022 23:21,Limited stock,TRUE,Handmade Steel Ball,63.68,SKU-OWJ-7111,p-9d66c07a
+76,7,1,,24/2/2020 19:10,Ships in one business day,TRUE,Unbranded Bronze Bacon,112.44,SKU-KWW-7571,p-a818b778
+77,5,1,,29/6/2022 6:32,Limited stock,TRUE,Unbranded Bamboo Chicken,17,SKU-VEI-8255,p-c4cd1368
+78,2,6,,15/1/2024 2:03,New this season,TRUE,Luxurious Steel Chips,144.4,SKU-LVI-7618,p-c4d0444e
+79,19,2,,11/3/2020 9:12,Customer favourite,TRUE,Practical Wooden Chips,40.86,SKU-DAQ-2427,p-282e226d
+,39,2,,15/1/2019 23:08,Limited stock,TRUE,Electronic Plastic Car,53.23,SKU-TXR-7595,p-14538a21
+81,2,4,,4/5/2021 12:37,Limited stock,TRUE,Generic Metal Pizza,29.5,SKU-DAQ-1045,p-915a4009
+82,3,2,,5/11/2024 21:10,Ships in one business day,FALSE,Elegant Steel Soap,37.13,SKU-MSN-5204,
+83,9,1,,11/11/2021 0:40,Ships in one business day,TRUE,Frozen Rubber Bacon,29.67,SKU-SRW-0982,p-e5d554ff
+84,1,14,89.26,9/10/2020 15:17,Ships in one business day,TRUE,Elegant Bamboo Fish,36.21,SKU-ZLV-1158,p-80339044
+85,23,7,,27/8/2024 14:15,Eligible for free returns,TRUE,Tasty Granite Pants,5.65,SKU-NRX-8832,p-397330d0
+86,2,22,136.57,22/9/2021 7:30,Customer favourite,FALSE,Incredible Aluminum Table,136.57,SKU-VLW-7947,p-d8aaa1ed
+87,1,1,,27/1/2022 4:01,Eligible for free returns,TRUE,Licesned Metal Chair,153.61,SKU-CKB-2937,p-3f368624
+88,9,1,,28/12/2023 12:16,Customer favourite,TRUE,Luxurious Granite Shoes,41.63,SKU-SMZ-2394,p-eef8264f
+89,12,3,122.4,25/7/2021 21:49,Limited stock,TRUE,Refined Plastic Chicken,,SKU-FHX-8374,
+90,31,2,,26/3/2021 20:31,Limited stock,TRUE,Generic Rubber Mouse,38.43,SKU-GUQ-9936,p-dc35fe04
+91,28,1,,7/9/2021 22:32,Limited stock,TRUE,,3.96,SKU-UDO-5433,p-416b94fc
+92,1,1,,17/4/2019 12:33,Ships in one business day,,Small Bamboo Computer,94.64,SKU-CPM-8402,p-d400f18e
+93,35,21,154.84,15/1/2019 10:32,Ships in one business day,TRUE,Soft Granite Bike,84.42,SKU-PDW-7400,p-62331a8c
+94,29,4,192.46,24/6/2019 9:39,Limited stock,TRUE,Tasty Marble Salad,66.95,SKU-BGP-4896,p-2a8b9b74
+95,4,1,142,4/9/2020 3:44,Ships in one business day,TRUE,Intelligent Wooden Shoes,,SKU-ITD-6485,p-9dc566d6
+96,28,1,,12/12/2023 16:19,Eligible for free returns,TRUE,Handmade Steel Fish,35.05,SKU-LTD-9991,p-b22c073d
+,15,10,,16/8/2019 6:00,Limited stock,TRUE,Rustic Bamboo Keyboard,157.06,SKU-VFB-5680,p-e86ed45d
+98,6,2,120.72,26/2/2023 4:36,Customer favourite,TRUE,Intelligent Rubber Shirt,120.72,SKU-ZTX-5922,p-133e6d3d
+99,24,22,,2/7/2022 2:50,New this season,TRUE,Handcrafted Ceramic Bacon,53.71,SKU-IAH-9080,p-7b773144
+100,35,5,,1/1/2019 7:48,Limited stock,TRUE,Small Steel Soap,66.52,SKU-UPR-1982,p-0433f306
+101,22,1,,3/1/2021 4:14,Limited stock,TRUE,Frozen Gold Table,99.39,SKU-IEJ-7884,p-fbd722e2
+102,37,1,,23/12/2019 11:56,Limited stock,TRUE,Fantastic Cotton Car,3.07,SKU-ZVL-2438,p-60029f2b
+103,7,1,,,Customer favourite,TRUE,Fantastic Bronze Ball,42.84,SKU-KBD-4916,P-195EB661
+,30,4,109,20/3/2024 2:14,Limited stock,TRUE,,109,SKU-SYK-3641,p-bae4f892
+105,22,7,122.1,21/8/2019 0:41,Ships in one business day,TRUE,Soft Aluminum Tuna,122.1,SKU-JHD-4260,p-a363aacb
+106,4,15,132.11,2/12/2023 7:18,New this season,,Recycled Bronze Fish,28.67,SKU-DGY-9051,p-550671f1
+107,11,14,93.37,17/2/2020 2:40,Customer favourite,TRUE,Handcrafted Steel Chair,42.5,SKU-DKJ-6925,p-b30c27e2
+108,3,4,,8/12/2019 11:45,Limited stock,TRUE,Fantastic Concrete Hat,35.21,,p-b96d5b50
+109,2,18,,13/4/2025 12:08,Customer favourite,TRUE,Fresh Bamboo Chair,5.06,SKU-OEO-4213,p-8541f7d1
+110,10,20,,8/5/2025 17:00,Customer favourite,TRUE,Intelligent Steel Table,26.8,SKU-UBC-2187,p-ed0dabd6
+111,13,8,43.61,2/6/2023 14:15,New this season,TRUE,Practical Steel Keyboard,11.08,SKU-ZGJ-7446,p-ca2e8cf5
+112,27,1,,6/5/2019 16:05,Ships in one business day,TRUE,Bespoke Steel Gloves,25.23,SKU-EXZ-3060,p-b577c464
+,34,21,128.54,6/11/2021 20:34,Customer favourite,TRUE,Electronic Concrete Bike,3.04,SKU-OWR-9158,p-0c903784
+114,15,13,,23/12/2019 15:44,Limited stock,FALSE,Incredible Plastic Cheese,66.29,SKU-XJU-5763,p-58d2ddb3
+115,22,12,,27/5/2024 1:34,Customer favourite,TRUE,Frozen Marble Soap,20.41, SKU-ZHQ-9489,p-94319537
+116,1,2,207.74,14/2/2020 6:37,Eligible for free returns,TRUE,Frozen Bronze Chips,105.21,SKU-OYR-4194,p-7efa97e1
+117,32,4,,16/7/2024 8:02,Ships in one business day,TRUE,Soft Plastic Gloves,3.86,SKU-UEE-2060,p-398b552e
+118,27,14,153.75,27/8/2023 18:53,Ships in one business day,TRUE,Refined Marble Cheese,58.28,SKU-ZUH-5797,p-90f5e24e
+119,23,10,,28/1/2019 10:23,Ships in one business day,TRUE,Licensed Bamboo Mouse,8.87,SKU-DWL-7410,p-0a739e34
+120,17,1,,8/12/2024 6:47,New this season,TRUE,Ergonomic Concrete Pizza,338.9,,
+,7,1,,25/8/2022 12:30,Limited stock,TRUE,Ergonomic Ceramic Mouse,28.29,SKU-AQM-7949,p-aa02f3f5
+122,2,2,,29/4/2023 8:30,Eligible for free returns,,Practical Granite Soap,42.44,SKU-ZDK-0768,p-05f01c44
+123,40,16,148.78,18/7/2022 15:00,Customer favourite,TRUE,Tasty Silk Tuna,4.47,SUK-QYR-9175,p-58483c8a
+124,19,6,,14/11/2024 8:45,Limited stock,TRUE,Soft Plastic Pants,11.34,SKU-CIS-6048,p-6560a668
+125,5,1,110.56,20/5/2023 6:19,CUSTOMER FAVOURITE,TRUE,Rustic Wooden Table,,SKU-CWD-2498,p-5269a055
+126,27,12,53.47,24/12/2023 9:15,Eligible for free returns,TRUE,Awesome Gold Towels,,SKU-YXI-7784,p-c6b57fc5
+127,9,12,,26/3/2024 21:47,New this season,TRUE,Gorgeous Rubber Tuna,116.9,SKU-LJY-8062,p-da31530a
+128,8,20,20.61,19/5/2024 18:54,Limited stock,TRUE,Handmade Rubber Mouse,20.61,SKU-AGU-0879,p-1c5f098b
+129,8,4,192.65,17/12/2023 5:15,Customer favourite,TRUE,Gorgeous Plastic Chicken,105.05,SKU-UHJ-9657,p-72b264f7
+,32,1,125.14,11/1/2021 18:38,Eligible for free returns,TRUE,Bespoke Marble Pants,69.01,SKU-ILL-2598,p-0f90069e
+131,7,9,54.52,19/4/2024 22:20,Ships in one business day,TRUE,Bespoke Aluminum Ball,27.01,SKU-CWE-7771,p-1a5a654b
+132,1,1,167.82,2020-09-29T23:32:09Z,Ships in one business day,TRUE,Unbranded Plastic Keyboard,94.38,SKU-CBA-4082,p-becfba15
+133,8,18,144.48,17/10/2019 11:01,Customer favourite,TRUE,Electronic Bronze Pizza,25.28,SKU-PFE-9994,p-8e00e3a1
+134,39,1,88.53,8/6/2019 10:24,New this season,TRUE,Modern Marble Salad,34.05,SKU-RUA-8945,p-7f45a5b5
+135,34,19,175.9,6/9/2023 18:19,Eligible for free returns,TRUE,Ergonomic Ceramic Towels,,SKU-TLM-1597 ,p-22c56ee2
+136,4,1,69.73,17/9/2019 19:07,Limited stock,TRUE,Frozen Granite Bike,13.83,SKU-LRC-2303,p-b91be06f
+137,17,3,,12/10/2023 12:37,Customer favourite,TRUE,Refined Steel Bike,44.81,SKU-XCV-3766,p-c64b3511
+138,27,16,,8/6/2021 3:59,New this season,TRUE,,63.86,SKU-XAT-6042,
+139,32,9,,,Ships in one business day,TRUE,Small Bronze Gloves,100.04,SKU-UUN-6000,
+140,38,1,,1/7/2023 22:51,New this season,TRUE,Fantastic Metal Towels,81.88,SKU-BAU-4418,p-38edf9d3
+141,2,20,84.02,13/5/2021 6:35,New this season,TRUE,Gorgeous Aluminum Hat,52.64,SKU-HNX-2630,p-ae364c96
+142,9,7,69.64,14/4/2022 14:49,Customer favourite,TRUE,Gorgeous Bronze Ball,17.73,SKU-JHR-3784,
+143,6,4,,25/4/2023 23:24,New this season,FALSE,Modern Bronze Car,143.61,SKU-JHJ-8842,p-78bbfd84
+144,19,8,,11/2/2024 4:12,Ships in one business day,TRUE,Licensed Bronze Cheese,10.09,SKU-OUX-7443,p-4a458a1c
+145,5,10,,7/11/2021 23:50,Limited stock,TRUE,Incredible Aluminum Bike,44.44,SKU-EDE-8207,p-a0aa00f0
+146,18,2,71.33,6/1/2021 19:40,Eligible for free returns,TRUE,Awesome Gold Computer,3.02,SKU-NIC-5259,
+147,13,11,,2022-09-25T08:55:15Z,Eligible for free returns,TRUE,Rustic Bronze Shirt,141.8,SKU-GGH-2330,p-f2b0987d
+148,10,5,,5/2/2022 10:43,Customer favourite,TRUE,Fantastic Steel Keyboard,77.07,SKU-BQN-3604,p-ff8169e9
+149,6,1,,21/8/2023 22:07,Limited stock,TRUE,Bespoke Steel Bike,41.88,SKU-HSQ-2673,p-146a3e3c
+150,36,299,,17/12/2019 23:35,Customer favourite,TRUE,Recycled Aluminum Bike,7.75,SKU-HIC-8543,p-ce2cd063
+151,1,9,,22/6/2020 11:33,Limited stock,TRUE,Incredible Plastic Salad,59.32,SKU-IQY-9315,p-c37da47e
+152,9,9,,19/8/2019 5:48,Eligible for free returns,TRUE,Recycled Gold Shirt,13.2,SKU-GBY-2229,p-105aa03a
+153,9,9,,24/11/2019 14:36,Limited stock,TRUE,Electronic Bamboo Keyboard,95.54,SKU-AZL-5360,
+,24,1,169.05,20/5/2019 11:34,New this season,TRUE,Sleek Steel Bacon,20.03,SKU-XPE-9518,p-45d45137
+155,9,2,,2019-07-05T09:33:54Z,Customer favourite,TRUE,Practical Concrete Shirt,112.21,SKU-SKL-4121,p-f615807c
+156,37,1,,18/1/2023 22:20,Limited stock,TRUE,Elegant Steel Cheese,134.02,SKU-TIE-9699,p-d379c8f8
+157,10,17,,11/8/2022 12:55,Ships in one business day,,Frozen Bamboo Ball,,SKU-TMN-7390,p-037123be
+158,12,20,,8/3/2019 4:48,New this season,TRUE,Refined Steel Shirt,17.48,SKU-PQL-8718,p-099c33ba
+159,2,1,,30/8/2019 0:21,Customer favourite,TRUE,Incredible Aluminum Towels,5.08,SKU-BZJ-1845,p-b15acedd
+,14,1,,18/12/2020 9:38,Limited stock,TRUE,Practical Bronze Keyboard,9.08,SKU-RTT-7879,p-04026ae6
+161,26,12,130.41,8/8/2021 16:19,New this season,TRUE,Tasty Cotton Chips,130.41,SKU-NXO-3766,p-d937ff3f
+162,9,20,,22/1/2021 21:23,Customer favourite,TRUE,Rustic Rubber Bacon,3.81,SKU-NRA-5930 ,P-0AC70D05
+163,4,4,,28/9/2024 9:47,Limited stock,TRUE,Handmade Gold Keyboard,27.13,SKU-GTM-2539,p-0a22d307
+164,26,21,,20/7/2021 10:38,Ships in one business day,TRUE,Handmade Granite Fish,22.45,SKU-ASU-2746,p-993fc825
+165,8,14,102.68,20/2/2020 19:47,Ships in one business day,TRUE,Soft Granite Mouse,84.89,SKU-BWU-1116,p-b3cadac1
+,12,3,70.26,22/4/2019 21:53,Customer favourite,TRUE,Fantastic Ceramic Mouse,70.26,SKU-LIP-9477,
+167,20,12,,10/4/2025 8:10,New this season,TRUE,Electronic Bronze Soap,16.65,SKU-ZRV-6253,p-4d92ec93
+168,1,7,,19/7/2023 19:51,New this season,TRUE,Fantastic Metal Car,3.47,SKU-POH-4374,p-3e5253ed
+169,28,12,,2019-01-27T13:07:24Z,Customer favourite,TRUE,Recycled Bronze Tuna,52.24,SKU-VPZ-8098,p-c7028245
+170,28,9,,7/2/2019 15:44,Limited stock,TRUE,Ergonomic Silk Hat,8.2,SKU-SCW-2438,p-9ba4cafc
+171,5,5,,3/10/2024 14:58,New this season,TRUE,Elegant Concrete Pizza,40.66,SKU-UQS-1287,p-86d42665
+172,27,13,,13/6/2019 22:09,Eligible for free returns,TRUE,Bespoke Granite Shoes,84.82,SKU-YAT-8020,p-4a66e0a4
+173,1,1,,31/7/2024 1:52,Ships in one business day,TRUE,Handmade Concrete Pizza,123.83,SKU-COE-3396,p-15116fb7
+174,37,3,-67.74,30/12/2024 1:04,New this season,TRUE,Modern Plastic Ball,11.87,SKU-EDE-2712,p-6257d687
+175,15,17,,8/4/2020 9:36,New this season,TRUE,Handcrafted Gold Cheese,102.46,SKU-RFZ-0482,p-3d7552e5
+176,18,4,,3/6/2025 8:38,Customer favourite,TRUE,Handmade Silk Shoes,4.2,SKU-UYW-2028,p-34179e06
+177,6,11,,21/5/2024 6:59,,,Electronic Granite Salad,4.37,SKU-XCS-2871,p-d8ebfdc5
+178,1,3,126.16,8/8/2022 21:36,Eligible for free returns,TRUE,Ergonomic Cotton Chair,79.8,SKU-MXS-5446,p-7f6a2e95
+179,1,1,195.1,21/2/2019 22:17,New this season,TRUE,Handmade Plastic Ball,75.93,SKU-HNR-0039,p-cb16cad7
+180,1,5,,23/9/2023 12:14,New this season,TRUE,Elegant Granite Bacon,157.68,SKU-BGX-3959,p-c6fbadee
+181,29,1,138.55,13/12/2019 6:22,Eligible for free returns,TRUE,Handcrafted Bamboo Shoes,138.55,SKU-WQC-8324 ,p-25da274b
+182,1,12,,22/4/2020 4:53,Ships in one business day,TRUE,Gorgeous Bronze Shoes,118.55,SKU-QAO-8937,p-7935422e
+183,31,21,,9/9/2022 8:20,Customer favourite,FALSE,Intelligent Cotton Chips,57.39,SKU-TKI-0630,p-3dd0d32a
+184,13,6,,12/8/2022 3:03,New this season,FALSE,Tasty Marble Bike,143.64,SKU-GYW-7515,p-78c76018
+185,36,4,,2/7/2024 9:11,Eligible for free returns,TRUE,Gorgeous Wooden Soap,38.28,SKU-QUK-6993,p-ac8bf1b9
+186,3,7,150.01,1/11/2024 22:37,New this season,TRUE,Gorgeous Bamboo Chair,8.94,SKU-EPZ-9968,p-d0c48b2b
+187,21,1,,15/3/2025 17:50,Customer favourite,TRUE,Unbranded Bamboo Pizza,,SKU-RYD-5877,p-efbc51d5
+188,1,10,110.69,17/7/2023 7:02,Limited stock,TRUE,Bespoke Bronze Chicken,53.49,SKU-OCL-9081,p-17e25b8b
+189,5,13,113.33,2/2/2024 16:15,Eligible for free returns,,Unbranded Bamboo Gloves,66.27,SKU-AJI-4305,p-8609ff91
+190,9,18,116.22,13/10/2024 2:13,,FALSE,Handcrafted Cotton Keyboard,15.59,SKU-NHB-3425,p-d5e97a20
+191,1,3,,28/1/2022 3:14,Limited stock,TRUE,Soft Aluminum Ball,22.76,SKU-MVR-8029,p-71f63150
+192,11,3,163.88,24/2/2020 3:48,ELIGIBLE FOR FREE RETURNS,TRUE,Incredible Gold Computer,37.98,SKU-UUP-3026,p-dbebc405
+193,3,18,,27/4/2025 9:58,Limited stock,TRUE,Fresh Marble Bacon,11.41,SKU-YWG-0383,p-60510b43
+194,26,17,97.61,8/12/2019 3:37,Ships in one business day,TRUE,Elegant Bronze Tuna,21.74,SKU-JIZ-1923,p-4d6e607d
+195,38,12,121.03,10/7/2024 8:05,New this season,TRUE,Luxurious Cotton Soap,105.02,SKU-WRX-9474,p-acc074f9
+196,1,16,74.28,26/8/2020 4:37,Limited stock,TRUE,Practical Plastic Table,74.28,SKU-SJQ-6414,p-76502097
+197,3,2,,12/7/2023 2:11,New this season,TRUE,Bespoke Plastic Tuna,137.92,SKU-ULR-8117,p-3d399e72
+198,1,17,,13/6/2021 8:22,NEW THIS SEASON,TRUE,Fantastic Ceramic Shoes,23.5,SKU-GXV-9005,p-b7509d21
+199,2,3,,13/12/2020 1:09,Customer favourite,TRUE,Incredible Granite Gloves,55.88,SKU-KOT-1119,p-7c85d8fe
+200,1,3,,19/4/2019 13:12,Limited stock,TRUE,Recycled Rubber Car,121.19,sku-bqw-9881,p-abdf3d36
+201,22,20,102.72,"Apr 21, 2019 09:48",Ships in one business day,TRUE,Practical Aluminum Bacon,54.58,SKU-MQJ-9841,p-fb4c767f
+202,37,7,,6/8/2019 9:17,Eligible for free returns,TRUE,Hanmdade Bronze Fish,77.89,SKU-QYW-0392,p-b07e17d2
+203,24,16,,13/2/2019 2:53,Customer favourite,TRUE,Handmade Silk Towels,17.5,SKU-BCK-6562,p-fd8e1797
+204,19,3,,5/12/2023 1:08,Limited stock,FALSE,,8.62,SKU-ERJ-6096,p-a385456c
+205,10,12,168.57,3/11/2024 6:30,New this season,TRUE,Tasty Plastic Soap,15.5,SKU-IIP-7315,p-455606c4
+206,16,8,,21/7/2021 19:13,Ships in one business day,TRUE,Fantastic Steel Computer,111.13,SKU-BLN-8959,p-ebf3831b
+207,11,6,,17/5/2023 4:43,Ships in one business day,TRUE,Generic Wooden Computer,128.15,SKU-OHY-4584,p-1072a343
+208,15,1,,16/6/2020 7:45,Ships in one business day,TRUE,Frozen Metal Salad,78.28,SKU-NCI-9776,p-0e09077e
+209,4,15,,15/1/2019 4:24,Limited stock,FALSE,Soft Bamboo Shoes,72.87,SKU-JQL-9845,p-4f909cd3
+210,40,7,207.17,1/10/2020 18:25,Limited stock,TRUE,Generic Aluminum Gloves,3.01,SKU-BTN-0625,
+211,2,9,95.11,10/1/2023 16:30,Ships in one business day,TRUE,Recycled Gold Soap,6.68,SKU-JGB-8920,p-db2dcc57
+212,22,1,,9/8/2024 7:53,New this season,TRUE,Small Metal Keyboard,105.5,SKU-NMG-0810,p-10511d78 
+213,32,2,,17/6/2021 2:34,Customer favourite,TRUE,Soft Bronze Towels,20.56,SKU-QGS-3587,p-079c88e7
+214,29,1,,4/6/2024 19:28,New this season,FALSE,Gorgeous Ceramic Chair,29.9,SKU-CCQ-4709,p-fd2da831
+215,1,22,213.61,6/8/2020 20:35,Customer favourite,TRUE,Intelligent Granite Hat,40.54,SKU-HZP-9008,p-870a023c
+216,25,1,,22/7/2021 19:24,Ships in one business day,TRUE,Frozen Bronze Soap,122.08,,p-5bf8f2eb
+217,24,11,16.68,19/7/2024 4:01,New this season,TRUE,Ergonomic Silk Table,16.68,SKU-ZMN-6515,p-053fc0fb
+218,1,1,,9/2/2020 7:57,Limited stock,TRUE,Frozen Marble Chair,33.37,SKU-GPC-2186,p-706a9395
+219,1,5,,29/9/2023 17:13,Ships in one business day,TRUE,Handcrafted Aluminum Bacon,152.94,SKU-SZA-5504,p-9799b99a
+220,19,5,126.27,13/8/2019 14:23,Limited stock,TRUE,Generic Ceramic Fish,12.42,SKU-FFY-7922,p-b2a2e35b
+221,39,1,154.37,3/3/2025 1:35,Eligible for free returns,TRUE,Tasty Granite Soap,47.76,SKU-MVR-6305,p-4b27676f
+222,3,17,156.73,23/8/2024 9:06,Customer favourite,TRUE,Handcrafted Plastic Computer,156.73,SKU-OBH-4970,p-d0a87f69
+223,2,1,,4/10/2024 14:29,,TRUE,Ergonomic Rubber Chicken,23.56,SKU-EGS-4080,p-162e4380
+224,2,6,,21/5/2023 23:19,Customer favourite,TRUE,Rustic Gold Ball,67.11,SKU-ZEY-3594,p-ae7c085c
+225,14,1,,7/10/2021 15:56,Eligible for free returns,TRUE,Fantastic Gold Sausages,88.14,SKU-DBO-2703,p-e75f81f7
+226,30,16,181.87,5/9/2019 4:46,New this season,TRUE,Rustic Silk Pizza,4.02,SKU-YJE-8780,
+227,16,1,,26/1/2024 19:25,Customer favourite,TRUE,Oriental Plastic Chips,4.74,SKU-CGL-9063,p-b909158d
+228,6,12,,13/9/2021 18:31,,TRUE,Fantastic Cotton Ball,110.76,SKU-UZZ-7655,p-6dbddffd
+229,9,164,132.84,24/2/2023 18:48,Eligible for free returns,TRUE,Handcrafted Wooden Towels,3.78,SKU-XGF-3693,p-2898be5c
+230,35,6,,20/10/2021 20:41,New this season,TRUE,Fresh Metal Gloves,103.33,SKU-MTO-7708,p-e0e8e86c
+231,36,16,,,New this season,TRUE,Unbranded Cotton Shirt,149.3,SKU-BIC-4534,p-57a8df18
+232,6,17,171.41,5/4/2020 9:34,Eligible for free returns,TRUE,Handmade Marble Chicken,39.5,SKU-VXJ-1420,p-db617d54
+233,1,2,147.32,20/5/2024 8:14,Ships in one business day,TRUE,Handmade Ceramic Shirt,147.32,SKU-FSK-7536,p-f7fccb98
+234,1,13,,15/9/2022 12:38,Customer favourite,TRUE,Unbranded Metal Chips,5.33,SKU-PCS-7873,p-5b7a9470
+235,7,4,138.75,15/11/2022 13:28,Customer favourite,TRUE,Sleek Bronze Chair,21.59,,p-c5fd4139
+236,5,16,,11/6/2021 22:20,Limited stock,TRUE,Unbranded Marble Shoes,43.48,SKU-ADJ-1070,p-59200b45
+237,10,11,8.26,25/3/2019 12:54,Limited stock,TRUE,Refined Gold Pants,8.26,SKU-VBB-7930,p-19d5cb8e
+238,19,2,,6/6/2025 23:42,Eligible for free returns,TRUE,Awesome Bamboo Keyboard,112.52,SKU-MLG-2870,p-f04cfa13
+239,1,4,,14/3/2024 13:39,Eligible for free returns,TRUE,Awesome Bamboo Computer,73.42,SKU-DBF-9135,p-cf08b74b
+240,1,10,,3/5/2024 2:57,Eligible for free returns,TRUE,Ergonomic Concrete Chicken,111.29,SKU-SHJ-5206,p-02ff1bc9
+241,33,1,17.24,11/4/2024 7:13,Ships in one business day,TRUE,Intelligent Cotton Table,10.46,SKU-CIX-8463,p-715916f5
+242,1,5,,8/7/2023 14:39,Eligible for free returns,TRUE,Modern Silk Cheese,151.84,SKU-RCP-1907,p-41a6d7fe
+243,3,20,,14/2/2020 19:37,Ships in one business day,TRUE,,138.57,SKU-YRZ-5324,p-27fbf3da
+244,1,22,165.12,23/9/2022 2:20,New this season,TRUE,Oriental Metal Fish,33.5,SKU-QYV-2219,p-c38abc22
+245,6,18,13.83,"Jul 10, 2020 00:00",Customer favourite,,Rustic Granite Fish,13.83,SKU-VUA-5235,p-21c1bc18
+246,6,13,36.13,1/3/2025 4:32,Ships in one business day,TRUE,Bespoke Steel Bike,36.13,SKU-IXL-6501,p-054e0e37
+247,23,7,122.49,31/3/2022 10:21,Customer favourite,TRUE,Unbranded Metal Car,92.6,SKU-CFC-6833,p-44e03575
+248,13,1,,25/4/2022 9:33,Customer favourite,TRUE,Refined Cotton Towels,158.15,SKU-AXL-7450,p-7e9accc4
+249,2,21,200.87,3/7/2022 2:09,Limited stock,TRUE,Frozen Steel Salad,7.06,SKU-PKP-9860,p-83b666d7
+250,16,2,115.71,25/2/2024 9:10,Customer favourite,TRUE,Handmade Plastic Tuna,59.89,SKU-BNJ-2319,p-5a6b1cc8
+251,24,20,,7/10/2023 21:25,Customer favourite,TRUE,Handmade Wooden Tuna,155.95,SKU-HSY-4714,p-c0e88759
+252,17,2,,19/5/2022 1:14,Limited stock,TRUE,Refined Cotton Bacon,3.28,SKU-CJX-7974,p-067a5e26
+253,1,13,,9/1/2022 19:20,Limited stock,TRUE,Awesome Granite Pizza,76.03,SKU-ZOZ-8800,p-774a8fb7
+254,5,1,,23/5/2023 15:46,Ships in one business day,FALSE,Luxurious Ceramic Chicken,31.28,SKU-PVH-5164, p-8c4c53b3
+255,10,14,,14/6/2024 19:09,Customer favourite,FALSE,Practical Steel Soap,7.31,SKU-VGY-8034,p-adc9ac32
+256,3,22,,24/4/2019 1:22,New this season,TRUE,Electronic Granite Chair,34.49,SKU-JBW-3942,p-69a5791c
+257,7,11,113.27,14/10/2021 20:39,Customer favourite,TRUE,Refined Wooden Shirt,113.27,SKU-YOM-6171,p-03dafa69
+258,20,1,,13/9/2022 1:51,Limited stock,TRUE,Frozen Cotton Soap,63.41,SKU-VOB-1707,p-5c925821
+259,33,2,93.73,18/4/2023 3:37,Eligible for free returns,TRUE,Licensed Metal Shoes,87.43,SKU-EKY-4246,p-181da788
+260,1,6,68.57,26/8/2022 20:30,New this season,TRUE,Fantastic Silk Shoes,55.29,SKU-PZK-7348,p-8919ebb4
+261,20,9,,24/10/2019 10:31,Customer favourite,TRUE,Bespoke Ceramic Chair,3.07,SKU-RGJ-4623,P-732E7F53
+262,4,2,42.72,23/10/2021 20:41,Eligible for free returns,TRUE,Sleek Silk Chair,42.72,SKU-HDK-5552,p-0e89d8db
+263,1,1,,2/9/2020 9:23,New this season,TRUE,Rustic Ceramic Ball,137.48,SKU-SZA-9747,p-bee14f5c
+264,2,3,147.18,28/4/2024 22:23,New this season,TRUE,Small Concrete Car,147.18,SKU-AIO-2752,p-5dd14b62
+265,8,8,82.5,2/11/2022 17:45,Customer favourite,FALSE,Fresh Gold Gloves,52.96,SKU-JEK-0888,p-224b41e6
+266,8,1,170.37,16/10/2021 3:58,Customer favourite,TRUE,Practical Ceramic Bacon,35.3,SKU-SMZ-1713,p-60cb89f7
+267,38,6,84.29,22/9/2023 17:53,Eligible for free returns,TRUE,Handmade Bronze Hat,3.34,SKU-ULB-4450,p-adaff63a
+268,17,22,196.54,27/9/2024 17:39,Eligible for free returns,TRUE,Licensed Bamboo Chips,153.63,SKU-PGK-0356,p-124a0a1a
+269,9,5,208.7,5/9/2023 5:26,Eligible for free returns,TRUE,Handmade Metal Table,30.06,SKU-AKV-6497,p-22caa27f
+270,20,4,,6/4/2024 17:07,Ships in one business day,TRUE,Fresh Bronze Pizza,73.16,SKU-XPI-9879,p-7dafab9f
+271,4,15,,12/6/2020 20:57,,TRUE,Generic Granite Shoes,27.2,SKU-NPT-0225,p-11e51c62
+272,12,15,,5/10/2020 4:20,New this season,TRUE,Modern Metal Car,12.3,SKU-PGB-1108,p-d2c85a10
+273,5,2,,8/6/2019 0:20,Limited stock,TRUE,Tasty Silk Gloves,108.66,SKU-YJQ-3436,p-ad110a12
+274,1,13,211.48,7/9/2020 2:03,Customer favourite,TRUE,Recycled Cotton Pants,76.67,SKU-ZRO-9536,p-a6f2b5ee
+275,37,12,91.05,21/8/2020 1:53,Customer favourite,TRUE,Intelligent Aluminum Cheese,31.49,SKU-XZC-0024,p-e80e5df9
+276,1,10,74.02,13/5/2022 9:54,,TRUE,Sleek Cotton Towels,21,SKU-UTB-9850,p-42cce866
+277,4,17,,,Eligible for free returns,TRUE,Elegant Marble Shirt,135.6,SKU-IJS-9059,
+278,7,1,,15/5/2024 16:09,Ships in one business day,TRUE,Tasty Steel Mouse,7.03,SKU-YPO-1379,p-02a08f61
+279,5,2,,12/2/2020 2:38,Limited stock,TRUE,Modern Plastic Cheese,104.45,SKU-GYO-9023,
+280,28,11,,7/2/2021 12:47,Customer favourite,TRUE,Small Granite Pizza,14.46,SKU-OBR-2439,p-b7b3b6c9
+281,34,1,22.27,20/7/2022 10:45,Ships in one business day,TRUE,Incredible Cotton Table,3.41,SKU-CXB-1835,p-bf34bb0a
+282,15,19,,16/10/2024 1:41,Ships in one business day,TRUE,Luxurious Marble Chicken,121.06,SKU-OVX-4757,p-91819095
+283,40,14,122.13,15/4/2025 13:25,Limited stock,TRUE,Fresh Wooden Mouse,3.11,SKU-KEN-6269,p-4f0df0d0
+284,18,4,202.34,7/1/2024 0:57,Ships in one business day,TRUE,,88.64,SKU-VPD-2476,p-45b11d79
+285,2,1,,23/5/2022 19:43,New this season,TRUE,Fresh Wooden Shirt,3.68,SKU-QFY-3026,p-3cc4fb8d
+286,7,2,,30/1/2020 2:21,,TRUE,Small Aluminum Gloves,86.19, SKU-TWZ-1263,
+287,3,1,,7/10/2020 15:47,New this season,TRUE,Luxurious Aluminum Sausages,126.38,SKU-IMG-9613,p-5dc1e7ed
+288,15,4,,25/10/2020 2:04,Limited stock,TRUE,Tasty Concrete Table,13.53,SKU-ROY-9927,p-daa6682c
+289,28,1,,3/4/2022 11:12,Ships in one business day,TRUE,BESPOKE RUBBER BALL,3,SKU-ZUH-9932,p-79a1268b
+290,39,1,213.58,4/11/2021 2:24,Ships in one business day,TRUE,Tasty Silk Shoes,82.15,SKU-QHH-9022,p-c0c08404
+291,39,8,82.69,10/12/2023 8:00,Ships in one business day,TRUE,Intelligent Metal Chips,64.43,SKU-GTS-4400,p-da808e9d
+292,3,1,93.04,18/12/2019 8:55,Eligible for free returns,TRUE,Practical Metal Pants,38.72,SKU-HKT-6481,p-f9cc5f5d
+293,1,1,93.21,11/5/2020 7:44,Eligible for free returns,TRUE,Licensed Ceramic Towels,11.37,SKU-VZB-3271,p-8168d603
+294,23,17,202.51,1/9/2024 4:53,Eligible for free returns,TRUE,Fresh Concrete Table,13.99,SKU-QKS-2892,p-f13c0b5f
+295,2,1,149.36,15/3/2024 2:05,Customer favourite,TRUE,Tasty Marble Pants,131.06,SKU-OKD-7519,p-a961c0a3
+296,12,3,,5/11/2019 10:36,New this season,TRUE,Bespoke Bronze Sausages,5.49,SKU-WWI-1433,p-d28ed3d9
+297,1,14,209.73,3/12/2020 16:48,Limited stock,TRUE,Generic Gold Shirt,3,SKU-SZM-2350,p-04544a5a
+298,30,18,,19/3/2020 0:02,New this season,TRUE,Awesome Granite Shirt,3.13,SKU-HTZ-1897,p-ab390b3a
+299,7,3,,28/6/2022 6:14,Ships in one business day,TRUE,Licensed Bamboo Table,131.65,SKU-AYR-5284,p-b227ed0a
+300,31,10,,22/3/2022 13:28,Customer favourite,TRUE,Luxurious Aluminum Hat,110.5,SKU-MHJ-6587,p-1fccc08e
+301,40,10,,27/3/2025 18:05,Limited stock,TRUE,Oriental Rubber Chicken,103.62,SKU-JEV-1188,p-00254e89
+302,19,1,,30/7/2024 10:05,Eligible for free returns,TRUE,Awesome Cotton Shirt,63.73,SKU-JIG-5998,p-f93b271c
+303,1,2,,30/10/2023 20:25,New this season,TRUE,Gorgeous Metal Pants,,SKU-VXY-7588,p-14b92219
+304,1,1,,29/7/2024 10:44,Customer favourite,TRUE,Modern Bronze Pants,53.46,SKU-TDS-6930,p-f3327df6
+305,17,10,113.76,23/12/2024 13:51,Customer favourite,TRUE,Elegant Aluminum Towels,113.76,SKU-MPN-6136,p-7d6d89cd
+306,2,1,102.67,30/6/2022 8:23,Customer favourite,TRUE,Handmade Marble Sausages,8.12,SKU-VDA-2615,p-2cc05bde
+307,2,16,79.89,21/3/2025 18:52,Eligible for free returns,TRUE,Refined Silk Salad,,SKU-KHE-0909,p-4a99a36b
+308,1,1,87.98,13/5/2021 9:40,New this season,TRUE,Oriental Concrete Sausages,87.98,SKU-EPN-2639,p-e7cf846e
+309,39,4,,8/8/2021 13:38,New this season,TRUE,Refined Metal Computer,8.78,SKU-EVN-6553,p-1c2c2fd3
+310,7,3,,21/3/2021 20:10,Ships in one business day,TRUE,Unbranded Marble Mouse,153.88,SKU-AMP-7371,p-5ade12ff
+311,4,18,,27/3/2020 12:02,Customer favourite,TRUE,Sleek Ceramic Tuna,150.06,SKU-AYM-9194,p-80bc163d
+312,2,3,,31/1/2024 23:30,Limited stock,TRUE,Ergonomic Granite Gloves,5.9,SKU-THO-8033,p-231d0a17
+313,1,7,,2/9/2022 7:19,Limited stock,TRUE,Frozen Concrete Hat,133.74,SKU-SNR-1363,p-c7d7f525
+314,30,1,,8/4/2025 19:53,Limited stock,TRUE,Awesome Metal Sausages,73.42,SKU-YDQ-9340,p-b3fe95b3
+315,3,3,,8/1/2022 4:30,Eligible for free returns,TRUE,Modern Metal Table,32.25,SKU-HWM-4903,p-7e884871
+316,37,7,,11/6/2022 22:33,Ships in one business day,TRUE,Ergonomic Silk Computer,148.44,SKU-DEQ-0319,p-fde3fec0
+317,16,20,166.79,7/8/2024 3:04,Eligible for free returns,TRUE,Fresh Marble Bacon,4.62,SKU-FUT-1568,p-a9316c9f
+318,34,1,,31/1/2025 21:28,Limited stock,TRUE,Elegant Rubber Table,6.2,SKU-MWP-9156,p-e8890e47
+319,1,4,,21/4/2019 5:29,New this season,TRUE,Rustic Marble Salad,138.08,SKU-PAK-4205,p-4fb081a2
+320,1,22,,23/12/2021 5:01,Limited stock,TRUE,Gorgeous Steel Pants,23.5,SKU-VFX-6991,p-3497570c
+,11,2,89.16,24/12/2023 2:12,New this season,TRUE,Tasty Silk Chair,87.79,SKU-XOP-2109,p-deb71c7b
+322,1,1,,3/3/2019 4:43,New this season,TRUE,Unbranded Metal Soap,116.11,SKU-WMG-3195,p-17d09c87
+323,5,1,,20/9/2019 19:22,Ships in one business day,TRUE,Ergonomic Cotton Salad,48.06,SKU-IUH-0145,p-d84eefe8
+324,2,2,,14/11/2020 9:36,Ships in one business day,TRUE,Licensed Aluminum Computer,5.19,SKU-EOA-7045,p-9250a3ed
+325,12,4,,31/7/2019 15:02,Ships in one business day,TRUE,Licensed Cotton Pants,3.15,SKU-AZQ-0967,p-c61473f1
+326,2,1,,8/1/2025 15:02,Customer favourite,TRUE,Bespoke Gold Tuna,46.08,SKU-VZJ-6918,p-cac0782f
+,16,2,35.22,23/2/2020 20:15,Customer favourite,TRUE,Awesome Aluminum Computer,5.14,SKU-HQO-3038,p-926e643e
+328,10,21,150.62,22/2/2019 5:46,Limited stock,TRUE,Refined Wooden Mouse,70.33,,p-45a66563
+329,31,1,175.7,12/11/2021 12:27,Eligible for free returns,TRUE,Ergonomic Granite Car,118.95,SKU-JAX-6794,p-3603c94a
+330,26,1,,24/3/2025 6:17,Customer favourite,FALSE,Intelligent Steel Towels,33.47,SKU-JUD-0370,p-e6f5aa8d
+331,10,8,,16/9/2022 3:46,Ships in one business day,TRUE,Intelligent Marble Hat,157.81,SKU-PTS-3610,p-9c110062
+332,8,4,,24/2/2019 18:39,,TRUE,Modern Steel Fish,11.78,SKU-NDQ-9444,p-88f052c1
+333,39,11,,12/2/2024 8:10,Limited stock,TRUE,Licensed Concrete Bacon,30.15,SKU-FCU-3370,p-61482c3d
+334,24,2,,26/7/2021 8:46, Eligible for free returns,TRUE,Generic Granite Keyboard,9.18,SKU-CCG-1280,p-dd6eb371
+335,2,5,,12/7/2021 14:32,Customer favourite,TRUE,Sleek Bamboo Hat,71.02,SKU-NSN-5369,p-87d870ab
+336,10,15,,31/1/2025 3:22,New this season,TRUE,Small Bamboo Chicken,85.76,SKU-NYM-7281,p-d036c466
+,8,9,,6/5/2023 9:53,Eligible for free returns,TRUE,Generic Rubber Chair,6.09,SKU-YFU-2299,p-f5d2b278
+338,7,1,,15/8/2024 14:45,,TRUE,Handmade Plastic Chips,73.74,SKU-TPX-8273,p-459a5d68
+339,2,8,,26/1/2022 8:41,Customer favourite,TRUE,Incredible Bronze Bacon,11.63,SKU-UXF-7087,p-7dcfbc4f
+340,14,12,117.94,,Ships in one business day,TRUE,Gorgeous Granite Chips,13.23, SKU-ZRL-9797,p-bfa6487f
+341,28,1,,10/9/2019 15:31,Ships in one business day,TRUE,Intelligent Aluminum Chips,57.65,SKU-YYO-2968,p-0d205823
+342,28,7,187.91,27/10/2019 23:13,Customer favourite,TRUE,Handcrafted Steel Table,102.65,SKU-OMH-1309,p-b64f42cc
+343,6,3,,9/7/2022 11:55, Eligible for free returns,TRUE,Handcrafted Wooden Pants ,101.54,SKU-FHZ-1309,p-575f81d7
+344,34,1014,,6/10/2023 18:48,New this season,TRUE,Tasty Gold Pants,27.55,SKU-IOO-6851,p-c1681fc3
+345,1,1,210.79,11/5/2023 18:36,Eligible for free returns,TRUE,Handcrafted Metal Hat,100.01,SKU-UXB-4023,p-ae3c3192
+346,6,18,,1/3/2019 5:51,Eligible for free returns,TRUE,Recycled Gold Shoes,52.97,SKU-ZTV-0329,p-64453ed4
+347,1,945,,19/6/2022 4:44,New this season,TRUE,Soft Ceramic Shoes,38.68,SKU-SBB-9655,p-f49199bc
+348,34,10,50.47,14/8/2024 23:47,New this season,TRUE,Licensed Bronze Salad,29.2,sku-kvv-4587,p-32fedc42
+349,29,1,,23/6/2020 21:08,Customer favourite,TRUE,Gorgeous Metal Hat,141.62,SKU-UUI-5280,p-21a2ecfb
+,3,6,,22/10/2021 10:30,New this season,TRUE,Bespoke Rubber Towels,,SKU-SRS-9319,p-60332e94
+351,33,3,29.18,12/4/2019 17:38,Customer favourite,FALSE,Generic Concrete Chips,3.08,SKU-BRT-4764,p-7bba8343
+352,16,15,,14/6/2024 10:14,New this season,TRUE,Soft Aluminum Shirt,81.46,SKU-GPO-1507,p-39d3d03a
+353,23,21,,3/4/2019 10:59,New this season,FALSE,Licensed Gold Chair,,SKU-TZT-0028,p-3d653cce
+354,2,4,,29/3/2023 5:23,Limited stock,TRUE,Recycled Aluminum Car,33.69,SKU-OGE-9644,p-92b22cd4
+355,2,1,218.2,7/10/2020 21:28,Customer favourite,TRUE,Unbranded Bronze Soap,55.84,SKU-SYS-6553,p-cd9ec77d
+356,24,4,,6/10/2024 14:12,Eligible for free returns,TRUE,Licensed Ceramic Chips,36.21,SKU-TQO-9726,p-6aecb972
+357,3,15,,29/8/2021 17:29,Limited stock,TRUE,Modern Gold Pizza,108.62,SKU-LQZ-3684,p-ba4b6436
+358,20,2,,5/4/2025 6:06,Customer favourite,TRUE,Soft Rubber Tuna,15.72,SKU-AMM-3582,p-9cadbd9f
+359,13,14,63.85,15/8/2020 15:11,,TRUE,Practical Concrete Computer,63.85,SKU-LRX-2916,p-14445191
+360,15,1,,26/12/2024 19:44,Limited stock,TRUE,Licensed Steel Bacon,43.06,SKU-SZF-7258,p-a64185aa
+361,4,3,65.81,4/12/2019 23:35,New this season,TRUE,Handmade Steel Fish,65.81,SKU-ORI-9058,p-4a23de2e
+362,35,2,147.72,17/5/2019 15:47,Customer favourite,TRUE,Soft Ceramic Chips,101.27,SKU-ETQ-2791,p-13d6a17b
+363,10,3,22,2024-09-24T18:56:53Z,,TRUE,,16.95,SKU-GRY-2377,p-27abf39d
+364,19,10,155.14,3/12/2023 8:16,Ships in one business day,TRUE,Soft Granite Table,155.14,SKU-CQF-9328,p-fdf271ff
+365,34,10,,24/6/2025 18:09,New this season,TRUE,Soft Ceramic Fish,85.71,SKU-HDQ-5972,p-0aea79f2
+366,2,5,,20/6/2024 12:13,Customer favourite,TRUE,Fresh Concrete Ball,33.62,SKU-UHU-7993,p-58ec4b8a
+367,1,7,,31/10/2023 10:16,Limited stock,TRUE,Intelligent Wooden Car,17.38,SKU-PHR-5313,p-d14efbc2
+368,1,10,192.89,5/12/2022 19:22,New this season,TRUE,Small Marble Computer,3.06,SKU-FDQ-0332,p-211c0fba
+369,39,12,,3/1/2024 1:45,Eligible for free returns,TRUE,Refined Steel Salad,3.05,SKU-EIR-9862,p-61d11eea
+370,21,9,,9/1/2023 13:12,New this season,TRUE,Handcrafted Silk Pants,100.14,SKU-KYK-2944,p-3b40b05d
+371,6,12,,23/5/2021 5:06,Ships in one business day,TRUE,Intelligent Concrete Keyboard,104.23,SKU-GWZ-1874,p-0d56eee0
+372,2,1,,21/4/2022 4:11,New this season,TRUE,Bespoke Silk Tuna,37.74,SKU-GBX-7346,p-6ad5b178
+,1,1,,18/4/2019 16:34,New this season,TRUE,Handmade Concrete Sausages,3.62,SKU-VJT-0577 ,p-fa887b04
+374,2,1,,21/4/2019 13:48,Ships in one business day,TRUE,Fantastic Granite Chair,6.37,SKU-GMF-6293,p-30e41b75
+375,16,14,53.04,27/5/2021 13:05,Limited stock,,Electronic Bamboo Bacon,25.99,SKU-JOK-7161,p-c0ff3076
+376,1,13,,21/8/2021 21:40,Eligible for free returns,,Handmade Gold Salad,4.23,,p-71ab26c1
+377,7,7,,27/11/2022 13:18,Eligible for free returns,TRUE,,106.53,SKU-TON-0525,p-b9d0bbad
+378,5,1,217.72,,Customer favourite,TRUE,Modern Bronze Car,3.23,SKU-RYA-6884,p-efc942ba
+379,18,5,125.39,10/12/2019 13:42,,TRUE,Intelligent Aluminum Table,14.27,SKU-BJL-5413,p-21599235
+380,1,1,158.21,25/3/2024 22:35, New this season,TRUE,Refined Marble Hat,62.65,SKU-FLZ-6925,
+381,19,18,,18/1/2024 15:52,New this season,TRUE,Intelligent Plastic Cheese,11.82,SKU-JSF-7977,p-62b98dcf
+382,27,5,,5/6/2023 2:00,Limited stock,TRUE,Luxurious Metal Mouse,6.61,SKU-ULO-8264,p-42beb75b
+383,18,5,,29/5/2022 3:34,New this season,TRUE,Rustic Rubber Towels,,,P-969AD72D
+,1,9,,21/2/2023 12:00,,TRUE,Soft Wooden Pants,84.9,SKU-QBS-2896,p-c835c291
+385,16,14,,31/1/2021 11:24,New this season,TRUE,Modern Steel Cheese,23.05,SKU-STU-1450,P-D02DE681
+386,2,6,142.54,17/7/2019 14:24,Ships in one business day,TRUE,Practical Bamboo Soap,142.54,SKU-YGM-0894,p-6300001c
+387,19,5,,30/8/2022 11:42,SHIPS IN ONE BUSINESS DAY,FALSE,Fantastic Steel Chicken,126.25,SKU-BTP-0546,p-4322dec4
+388,1,21,169.94,14/9/2022 0:48,Customer favourite,TRUE,Small Cotton Cheese,14.29,SKU-NFS-4142,p-ecb3fe68
+389,4,1,,17/4/2020 18:10,Eligible for free returns,TRUE,Soft Rubber Gloves,14.34,SKU-BCC-4784,p-74681205
+390,24,22,,29/12/2020 19:04,Eligible for free returns,TRUE,Modern Rubber Bacon,82.48,SKU-INR-8046,p-c828e466
+391,2,22,,26/3/2023 23:20,Eligible for free returns,TRUE,Oriental Plastic Mouse,121.43,SKU-AGW-3989,p-121618a4
+392,2,1,,19/9/2023 18:32,Ships in one business day,TRUE,Bespoke Granite Sausages,122.24,SKU-ZTA-9258,p-255a1b1a
+393,2,15,,30/5/2019 15:38,Limited stock,,Oriental Aluminum Keyboard,21.55,SKU-APK-8047,p-d53190b4
+394,3,1,,7/8/2023 23:43,Customer favourite,TRUE,Frozen Ceramic Cheese,4.33,SKU-ZFR-7969,p-e24bcf73
+395,25,1,211.5,5/12/2022 4:24,Eligible for free returns,,Small Aluminum Towels,29.94,SKU-NQR-7863,p-4b13bc46
+396,26,21,46.48,13/12/2021 8:40,Customer favourite,TRUE,Incredible Steel Table,4.91,SKU-QUI-0025,p-3a747f2f
+397,3,1,,14/3/2022 11:58,Limited stock,TRUE,Licensed Steel Soap,34.96,SKU-WBD-0260,p-c8b1a2ed
+398,2,1,,17/7/2022 0:28,Eligible for free returns,TRUE,Fantastic Aluminum Keyboard,50.84,SKU-MQH-4494,p-a43ddf39
+399,8,5,,23/2/2024 21:05,Customer favourite,TRUE,Electronic Plastic Ball,17.2,SKU-YEQ-3226,p-d7b8c2d3
+400,8,18,,23/6/2019 2:33,Limited stock,TRUE,Gorgeous Silk Hat,4.8,SKU-TBN-4860,p-d4304539
+401,34,19,175.9,6/9/2023 18:19,Eligible for free returns,TRUE,Ergonomic Ceramic Towels,,SKU-TLM-1597 ,p-22c56ee2
+402,37,7,,6/8/2019 9:17,Eligible for free returns,TRUE,Hanmdade Bronze Fish,77.89,SKU-QYW-0392,p-b07e17d2
+403,5,1,217.72,,Customer favourite,TRUE,Modern Bronze Car,3.23,SKU-RYA-6884,p-efc942ba
+404,18,4,,3/6/2025 8:38,Customer favourite ,TRUE,Handmade Silk Shoes,4.2,SKU-UYW-2028,p-34179e06
+405,11,3,163.88,24/2/2020 3:48,ELIGIBLE FOR FREE RETURNS ,TRUE,Incredible Gold Computer,37.98,SKU-UUP-3026,p-dbebc405
